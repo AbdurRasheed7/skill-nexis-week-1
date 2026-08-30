@@ -32,7 +32,6 @@ pip install -r requirements.txt
 jupyter notebook skill_nexis_week1_assignment.ipynb
 ```
 
-Run all cells. The Titanic section will create:
 
 ```text
 data/titanic_cleaned.csv
